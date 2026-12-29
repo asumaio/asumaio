@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Asuma: code, tools and pixel games. A pixel art level with a frog on a laptop next to a tiny town" width="100%">
+<img src="banner-v2.png" alt="Asuma: code, tools and pixel games. A pixel art level with a frog on a laptop next to a tiny town" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=14&duration=2800&pause=900&color=8DFFD0&center=true&vCenter=true&width=600&height=40&lines=Software+engineer+from+Porto;Tools+and+userscripts+for+pixel+games;And+other+things+that+need+code" alt="Software engineer from Porto. Tools and userscripts for pixel games, and other things that need code.">
 
