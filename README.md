@@ -1,20 +1,52 @@
-<a href="https://asuma.site"><img src="banner.png" alt="Asuma's pond: a pixel art pond in Porto with a frog on a lily pad" width="100%"></a>
+<div align="center">
 
-# hi, i'm Asuma 🐸
+<img src="banner.png" alt="Asuma: pixel games and code, a pixel art level with a frog holding a gamepad next to a tiny town" width="100%">
 
-Software engineer from Porto, Portugal. I love pixel games, management-style games and writing code.
+<img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=14&duration=2800&pause=900&color=8DFFD0&center=true&vCenter=true&width=600&height=40&lines=I+want+to+make+pixel+games;Management+games+enjoyer;Software+engineer+from+Porto" alt="I want to make pixel games. Management games enjoyer. Software engineer from Porto.">
 
-### 🪷 What I'm building
+[![Website](https://img.shields.io/badge/website-asuma.site-35266a?style=for-the-badge)](https://asuma.site)
+[![Ko-fi](https://img.shields.io/badge/ko--fi-asumaio-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/asumaio)
+![Profile views](https://komarev.com/ghpvc/?username=asumaio&style=for-the-badge&color=ffab3d&label=visitors)
 
-**[asuma.site](https://asuma.site)**, my personal website: a tiny pixel pond where a frog called Froge lives. The code is in [froge-pond](https://github.com/asumaio/froge-pond).
+</div>
 
-- Porto's real time, weather, sunrise and sunset
-- Portuguese boats and fish, each with a bit of history
-- Holidays that dress the city up, from São João to Freedom Day
-- A firefly game and a pond album to fill
+## 🎮 Player one
 
-Plain HTML, CSS and JavaScript on the front, Node on the back, no dependencies.
+```yaml
+name: Asuma
+class: software engineer
+location: Porto, Portugal
+loves: [pixel games, management-style games, writing code]
+current_quest: making pixel games
+```
 
-### ☕ Say hi
+## 🕹️ Quests
 
-[asuma.site](https://asuma.site) · [buy me a coffee](https://ko-fi.com/asumaio)
+| | Project | What it is |
+|---|---|---|
+| 👾 | **Pixel games** | Where I'm heading. Nothing released yet, the first ones will show up here |
+| 🐸 | [**froge-pond**](https://github.com/asumaio/froge-pond) | The code of [asuma.site](https://asuma.site), my personal website: a pixel pond with a frog in it |
+
+## 🎒 Inventory
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,sqlite,git" alt="JavaScript, HTML, CSS, Node.js, SQLite, Git">
+</div>
+
+## 📊 Stats
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asumaio&theme=tokyonight" alt="GitHub profile summary" width="100%">
+<img src="https://streak-stats.demolab.com/?user=asumaio&theme=tokyonight&hide_border=true" alt="Contribution streak" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asumaio&theme=tokyonight" alt="Languages" width="41%">
+</div>
+
+## ☕ Power-ups
+
+<div align="center">
+
+If you want to fuel the next game:
+
+<a href="https://ko-fi.com/asumaio"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="40"></a>
+
+</div>
