@@ -20,18 +20,35 @@ loves: [pixel games, management-style games, writing code]
 builds: [tools, userscripts, and other software]
 ```
 
+## ⭐ Latest project: Pixel Studio
+
+<div align="center">
+
+<a href="https://studio.asuma.site"><img src="https://raw.githubusercontent.com/asumaio/PixelStudio/main/docs/img/studio.png" alt="The Pixel Studio interface" width="100%"></a>
+
+Turn images into ready-to-paint pixel art for **wplace**, **bplace**, **PixelCanvas** and **PixelPlanet**.<br>
+It runs entirely in your browser: your images are never uploaded.
+
+[![Try it](https://img.shields.io/badge/try_it-studio.asuma.site-2f8a45?style=for-the-badge)](https://studio.asuma.site)
+[![Code](https://img.shields.io/badge/code-PixelStudio-35266a?style=for-the-badge&logo=github)](https://github.com/asumaio/PixelStudio)
+
+![Stars](https://img.shields.io/github/stars/asumaio/PixelStudio?style=flat-square&color=ffab3d)
+![Last commit](https://img.shields.io/github/last-commit/asumaio/PixelStudio?style=flat-square&color=8dffd0)
+![Top language](https://img.shields.io/github/languages/top/asumaio/PixelStudio?style=flat-square&color=3178c6)
+
+</div>
+
 ## 🕹️ Quests
 
 | | Project | What it is |
 |---|---|---|
-| 🛠️ | **Game tools and userscripts** | Software around the pixel games I play. They will show up here |
-| 📦 | **Other projects** | Software that has nothing to do with games |
+| 🎨 | [**PixelStudio**](https://github.com/asumaio/PixelStudio) | Image to pixel art converter and editor for pixel canvas games, at [studio.asuma.site](https://studio.asuma.site) |
 | 🐸 | [**froge-pond**](https://github.com/asumaio/froge-pond) | The code of [asuma.site](https://asuma.site), my personal website: a pixel pond with a frog in it |
 
 ## 🎒 Inventory
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,sqlite,git" alt="JavaScript, HTML, CSS, Node.js, SQLite, Git">
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,vite,vitest,sqlite,git" alt="TypeScript, Vite, Vitest, JavaScript, HTML, CSS, Node.js, SQLite, Git">
 </div>
 
 ## 📊 Stats
