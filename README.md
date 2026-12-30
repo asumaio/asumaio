@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/website-asuma.site-35266a?style=for-the-badge)](https://asuma.site)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-asumaio-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/asumaio)
+[![Discord](https://img.shields.io/badge/discord-join_the_pond-5865f2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DJ3FEURx8e)
 ![Profile views](https://komarev.com/ghpvc/?username=asumaio&style=for-the-badge&color=ffab3d&label=visitors)
 
 </div>
@@ -57,18 +58,6 @@ It runs entirely in your browser: your images are never uploaded.
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asumaio&theme=tokyonight" alt="GitHub profile summary" width="100%">
 <img src="https://streak-stats.demolab.com/?user=asumaio&theme=tokyonight&hide_border=true" alt="Contribution streak" width="49%">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asumaio&theme=tokyonight" alt="Languages" width="41%">
-</div>
-
-## 💬 Come hang out
-
-<div align="center">
-
-**Asuma's pond** is my Discord server: ideas for my scripts, bug reports, pixel art and anything else.
-
-<a href="https://discord.gg/DJ3FEURx8e"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FDJ3FEURx8e%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&label=members&color=35266a&labelColor=5865f2&style=for-the-badge&cacheSeconds=3600&logo=discord&logoColor=white" alt="Discord members" height="32"></a>
-<a href="https://discord.gg/DJ3FEURx8e"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FDJ3FEURx8e%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=online&color=2f8a45&labelColor=5865f2&style=for-the-badge&cacheSeconds=3600" alt="Discord members online" height="32"></a>
-<a href="https://discord.gg/DJ3FEURx8e"><img src="https://img.shields.io/badge/join-the_pond-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord server" height="32"></a>
-
 </div>
 
 ## ☕ Power-ups
